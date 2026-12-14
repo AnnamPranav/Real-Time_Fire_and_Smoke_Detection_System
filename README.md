@@ -1,4 +1,5 @@
-# Fire & Smoke Detection System
+# Real-Time Fire and Smoke Detection System
+
 
 A real-time Fire & Smoke Detection System built using Computer Vision and Deep Learning. The system detects fire and smoke from live camera feeds or video files and provides real-time monitoring with a visual dashboard. It is designed for surveillance, industrial safety, smart buildings, and early hazard detection. :contentReference[oaicite:0]{index=0}
 
